@@ -120,6 +120,7 @@ def get_CP_metadata(filename, start_date, end_date):
     _DATA_TYPES = """
         <http://meta.icos-cp.eu/resources/cpmeta/icosOtcL2Product>
         <http://meta.icos-cp.eu/resources/cpmeta/icosOtcFosL2Product>
+        <http://meta.icos-cp.eu/resources/cpmeta/oceanL2Product>
     """
     _QUERY_PREFIX = """prefix cpmeta: <http://meta.icos-cp.eu/ontologies/cpmeta/>
                      prefix otcmeta: <http://meta.icos-cp.eu/ontologies/otcmeta/>
